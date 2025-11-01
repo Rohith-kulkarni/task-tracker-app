@@ -1,0 +1,39 @@
+.navbar-main-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: darkgray;
+    align-items: center;
+    color: white;
+}
+
+.navbar-search-input-element{
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 2px solid rgb(rgb(34, 32, 35), green, blue);
+    font-size: large;
+}
+
+.add-new-task-button-nav{
+    padding: 6px 12px;
+    border: none;
+    border-radius: 7px;
+}
+
+.add-new-task-button-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-decoration: none;
+}
+
+.navbar-search-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+Link{
+    text-decoration: none;
+}
